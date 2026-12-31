@@ -1,0 +1,1 @@
+(function(){"use strict";const panel=document.getElementById("consult-panel");if(!panel)return;const content=document.createElement("details");content.className="source";const summary=document.createElement("summary");summary.textContent="상세 상담·고전 원문 펼쳐 보기";content.appendChild(summary);while(panel.firstChild)content.appendChild(panel.firstChild);panel.appendChild(content)})();
